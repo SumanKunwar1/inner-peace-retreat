@@ -97,6 +97,8 @@ export const inclusions: Inclusion[] = [
   "Airport transfers (Kathmandu)",
   "Translation services (multiple languages)",
   "Guided meditation sessions",
+  "Workshop on mindfulness and compassion",
+  "Cultural excursions in Kathmandu",
   "Certificate of completion",
 ];
 
