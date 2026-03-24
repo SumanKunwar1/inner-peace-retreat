@@ -100,7 +100,7 @@ function RetreatGalleryModal({ retreat, onClose }: { retreat: Retreat; onClose: 
                 <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                   <Images className="w-8 h-8 text-primary/50" />
                 </div>
-                <p className="font-heading text-lg text-foreground/60">Photos & videos coming soon</p>
+                <p className="font-heading text-lg text-foreground/60">Photos & videos of this event coming soon</p>
                 <p className="font-sans text-sm text-muted-foreground mt-1">Content will be uploaded after the retreat concludes</p>
               </div>
             ) : (
